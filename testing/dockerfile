@@ -4,7 +4,6 @@ WORKDIR /app
 
 # Copiamos los archivos que definen dependencias
 COPY pom.xml .
-RUN mvn -q dependency:go-offline
 
 # Copiamos el código fuente
 COPY src ./src

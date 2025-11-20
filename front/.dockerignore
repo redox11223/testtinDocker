@@ -1,0 +1,42 @@
+# ============================
+# React + Vite Frontend
+# ============================
+
+# Build output
+dist/
+dist-ssr/
+
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# Local env files
+.env
+.env.*
+*.local
+
+# IDE & editors
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Temp
+*.swp
+*.swo
+*.tmp

@@ -1,0 +1,44 @@
+# ============================
+# Spring Boot / Maven Backend
+# ============================
+
+# Maven build output
+target/
+
+# Maven local repo cache (never needed in Docker build)
+.mvn/
+.mvnw
+.mvnw.cmd
+
+# IDE & editor config
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Temporary files
+*.swp
+*.swo
+*.tmp
+
+# Env files (NEVER send to Docker)
+.env
+.env.local
+.env.development
+.env.production
+
+# Node modules accidentally inside backend (just in case)
+node_modules/

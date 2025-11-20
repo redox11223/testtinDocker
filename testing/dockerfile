@@ -1,0 +1,24 @@
+# ---- Etapa 1: build del JAR con Maven ----
+FROM maven:3.9.6-eclipse-temurin-21 AS builder
+WORKDIR /app
+
+# Copiamos los archivos que definen dependencias
+COPY pom.xml .
+RUN mvn -q dependency:go-offline
+
+# Copiamos el código fuente
+COPY src ./src
+
+# Compilamos el proyecto para producción
+RUN mvn -q clean package -DskipTests
+
+# ---- Etapa 2: imagen final mínima ----
+FROM eclipse-temurin:21-jre
+WORKDIR /app
+
+# Copiamos solo el JAR ya construido (más liviano)
+COPY --from=builder /app/target/*.jar app.jar
+
+EXPOSE 8080
+
+CMD ["java", "-jar", "app.jar"]

@@ -1,0 +1,129 @@
+#############################
+# 🌱 BACKEND – SPRING BOOT
+#############################
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Spring Tool Suite
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+
+#############################
+# ⚛️ FRONTEND – REACT + VITE
+#############################
+
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.cache
+vite.config.ts.timestamp-*
+vite.config.js.timestamp-*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# Env files (IMPORTANT)
+.env
+.env.development
+.env.production
+.env.local
+.env.test
+
+#############################
+# 🐳 DOCKER & DEPLOY
+#############################
+
+# Docker files created at runtime
+docker-data/
+docker-compose.override.yml
+
+# Ignore volumes & temp data
+postgres-data/
+db-data/
+redis-data/
+
+#############################
+# 🔐 SECURITY
+#############################
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.keystore
+*.jks
+
+#############################
+# 🧪 TESTING
+#############################
+
+# Coverage
+coverage/
+.coverage
+coverage-final.json
+.nyc_output
+
+#############################
+# 🛠️ OTHER
+#############################
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# JetBrains
+*.idea_modules/
+
+# Local environment configs
+*.local
